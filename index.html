@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masterclass: Dev Mobile & Arquitetura</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Dev<span>Mobile</span></div>
+        <ul class="nav-links">
+            <li><a href="#mobile">Mobile</a></li>
+            <li><a href="#mvc">MVC</a></li>
+            <li><a href="#ux">UX & Acessibilidade</a></li>
+            <li><a href="#seguranca">Segurança</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <h1>Desenvolvimento Mobile Moderno</h1>
+        <p>A união entre arquitetura robusta e experiência do usuário.</p>
+        <a href="#mobile" class="btn-start">Explorar Conteúdo</a>
+    </header>
+
+    <main class="container">
+        
+        <section id="mobile" class="card">
+            <i class="fas fa-mobile-alt icon-main"></i>
+            <h2>Desenvolvimento Mobile</h2>
+            <p>O desenvolvimento mobile foca na criação de ecossistemas portáteis. A grande diferença hoje é a escolha entre:</p>
+            <div class="grid-info">
+                <div><strong>Nativo:</strong> Performance máxima (Swift/Kotlin).</div>
+                <div><strong>Cross-Platform:</strong> Um código, duas telas (Flutter/React Native).</div>
+            </div>
+        </section>
+
+        <section id="mvc" class="card">
+            <h2>Arquitetura MVC</h2>
+            <p>O padrão <strong>Model-View-Controller</strong> é o alicerce para aplicativos escaláveis:</p>
+            <div class="mvc-container">
+                <div class="mvc-box"><strong>Model</strong><br>Dados e Lógica</div>
+                <div class="arrow">↔</div>
+                <div class="mvc-box"><strong>Controller</strong><br>O Cérebro</div>
+                <div class="arrow">↔</div>
+                <div class="mvc-box"><strong>View</strong><br>Interface</div>
+            </div>
+        </section>
+
+        <section id="ux" class="card">
+            <h2>Usabilidade & Acessibilidade</h2>
+            <div class="flex-row">
+                <div class="info-block">
+                    <h3><i class="fas fa-user-check"></i> Usabilidade</h3>
+                    <p>Foco na jornada do usuário. O app deve ser fácil de aprender e memorável.</p>
+                </div>
+                <div class="info-block">
+                    <h3><i class="fas fa-wheelchair"></i> Acessibilidade</h3>
+                    <p>Inclusão digital através de contraste, tamanhos de fonte adaptáveis e suporte a leitura de tela.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="seguranca" class="card highlight">
+            <h2>Segurança e Responsividade</h2>
+            <p><strong>Segurança no MVC:</strong> Ao isolar o <em>Model</em>, garantimos que vulnerabilidades de interface (View) não exponham diretamente as regras de negócio ou o banco de dados.</p>
+            <p><strong>Design Responsivo:</strong> Não é apenas "encolher" o site, mas reorganizar os elementos para que a experiência seja fluida em qualquer densidade de pixels.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Apresentação Técnica &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
